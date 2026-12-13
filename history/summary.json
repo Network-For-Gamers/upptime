@@ -118,11 +118,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "nfg-mc-rpg",
     "status": "down",
-    "uptime": "96.04%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "86.85%",
-    "uptimeYear": "96.04%",
+    "uptime": "96.01%",
+    "uptimeDay": "91.61%",
+    "uptimeWeek": "98.80%",
+    "uptimeMonth": "86.57%",
+    "uptimeYear": "96.01%",
     "time": 143,
     "timeDay": 147,
     "timeWeek": 149,
@@ -169,7 +169,7 @@
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 762,
-      "2026-12-13": 0
+      "2026-12-13": 121
     }
   },
   {
