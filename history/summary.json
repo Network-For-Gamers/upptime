@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 1093,
     "timeDay": 762,
-    "timeWeek": 1010,
+    "timeWeek": 1040,
     "timeMonth": 991,
     "timeYear": 1093,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 1434,
     "timeDay": 1153,
-    "timeWeek": 1334,
+    "timeWeek": 1325,
     "timeMonth": 1389,
     "timeYear": 1434,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 578,
     "timeDay": 339,
-    "timeWeek": 514,
+    "timeWeek": 521,
     "timeMonth": 545,
     "timeYear": 578,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "99.26%",
     "time": 1047,
     "timeDay": 697,
-    "timeWeek": 945,
+    "timeWeek": 956,
     "timeMonth": 999,
     "timeYear": 1047,
     "dailyMinutesDown": {
@@ -87,7 +87,7 @@
     "uptimeYear": "99.85%",
     "time": 143,
     "timeDay": 104,
-    "timeWeek": 139,
+    "timeWeek": 140,
     "timeMonth": 145,
     "timeYear": 143,
     "dailyMinutesDown": {
@@ -107,7 +107,7 @@
     "uptimeYear": "100.00%",
     "time": 145,
     "timeDay": 109,
-    "timeWeek": 139,
+    "timeWeek": 140,
     "timeMonth": 145,
     "timeYear": 145,
     "dailyMinutesDown": {}
@@ -117,14 +117,14 @@
     "url": "mc.networkforgamers.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "nfg-mc-rpg",
-    "status": "down",
-    "uptime": "93.44%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "25.48%",
-    "uptimeMonth": "69.75%",
-    "uptimeYear": "93.44%",
+    "status": "up",
+    "uptime": "93.27%",
+    "uptimeDay": "58.78%",
+    "uptimeWeek": "25.49%",
+    "uptimeMonth": "68.39%",
+    "uptimeYear": "93.27%",
     "time": 143,
-    "timeDay": 99,
+    "timeDay": 121,
     "timeWeek": 142,
     "timeMonth": 145,
     "timeYear": 143,
@@ -176,7 +176,7 @@
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 850,
-      "2026-12-21": 0
+      "2026-12-21": 594
     }
   },
   {
@@ -192,7 +192,7 @@
     "uptimeYear": "99.50%",
     "time": 1595,
     "timeDay": 1548,
-    "timeWeek": 1775,
+    "timeWeek": 1782,
     "timeMonth": 1740,
     "timeYear": 1595,
     "dailyMinutesDown": {
@@ -213,7 +213,7 @@
     "uptimeYear": "100.00%",
     "time": 1259,
     "timeDay": 885,
-    "timeWeek": 1216,
+    "timeWeek": 1230,
     "timeMonth": 1222,
     "timeYear": 1259,
     "dailyMinutesDown": {}
@@ -231,7 +231,7 @@
     "uptimeYear": "100.00%",
     "time": 565,
     "timeDay": 357,
-    "timeWeek": 507,
+    "timeWeek": 517,
     "timeMonth": 562,
     "timeYear": 565,
     "dailyMinutesDown": {}
@@ -249,7 +249,7 @@
     "uptimeYear": "100.00%",
     "time": 903,
     "timeDay": 545,
-    "timeWeek": 839,
+    "timeWeek": 848,
     "timeMonth": 891,
     "timeYear": 903,
     "dailyMinutesDown": {}
@@ -267,7 +267,7 @@
     "uptimeYear": "100.00%",
     "time": 1917,
     "timeDay": 1149,
-    "timeWeek": 1758,
+    "timeWeek": 1765,
     "timeMonth": 1884,
     "timeYear": 1917,
     "dailyMinutesDown": {}
@@ -285,7 +285,7 @@
     "uptimeYear": "99.77%",
     "time": 1034,
     "timeDay": 682,
-    "timeWeek": 988,
+    "timeWeek": 1001,
     "timeMonth": 1043,
     "timeYear": 1034,
     "dailyMinutesDown": {
